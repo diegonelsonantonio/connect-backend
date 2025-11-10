@@ -1,0 +1,23 @@
+# ----------------------------------------
+# CORE: Framework y Extensiones
+# ----------------------------------------
+Flask
+Flask-Cors             # Para manejar peticiones de diferentes dominios (frontend)
+Flask-JWT-Extended     # Para manejar la autenticación con JSON Web Tokens
+
+# ----------------------------------------
+# DATABASE: MongoDB
+# ----------------------------------------
+Flask-PyMongo          # Para integrar Flask con MongoDB (usando PyMongo)
+
+# ----------------------------------------
+# UTILITIES: Herramientas de Desarrollo y Seguridad
+# ----------------------------------------
+python-dotenv          # Para cargar variables de entorno (.env)
+bcrypt                 # Para hashear y verificar contraseñas de forma segura
+
+# ----------------------------------------
+# STORAGE & IMAGES: Backblaze B2 y Procesamiento de Imágenes
+# ----------------------------------------
+requests               # Para hacer peticiones HTTP a la API de Backblaze B2
+Pillow                 # Para el procesamiento de imágenes (redimensionar, validar)

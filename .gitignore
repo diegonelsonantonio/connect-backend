@@ -1,0 +1,36 @@
+# Archivos y carpetas generados automáticamente/específicos del entorno
+
+# Entorno virtual de Python
+# Ignora la carpeta 'env' que contiene las dependencias instaladas.
+/env
+
+# Archivos de configuración de entorno
+# El archivo .env contiene variables de entorno sensibles (claves, tokens, etc.)
+.env
+
+# Archivos de caché y compilados
+# Ignora archivos de caché de Python
+__pycache__/
+*.pyc
+
+# Archivos específicos de Cloud/Deployment (si contienen claves sensibles o son generados)
+# El archivo .cloudignore ya está presente en tu estructura, pero es buena práctica listarlo aquí si no debe ser rastreado.
+.cloudignore
+# Archivos de log
+*.log
+
+# Archivos específicos del editor (VS Code)
+# Ignora la carpeta de configuración local de VS Code
+.vscode/
+
+# Archivos de claves/información sensible
+# Si 'claves.py' contiene credenciales o información sensible, ¡DEBE ser ignorado!
+# Si contiene código que SÍ debe ser versionado, omite esta línea.
+# Suponiendo que contiene CLAVES, lo ignoramos:
+claves.py
+
+# Archivos de despliegue/scripts generados o específicos de la máquina (opcional)
+# Normalmente los scripts de despliegue/test se versionan, pero puedes ignorarlos si son específicos de tu máquina.
+# Si el archivo 'deploy.ps1', 'test_api.ps1' o 'view_logs.ps1' contiene rutas/claves personales, deberías ignorarlos.
+# Dejamos la opción de ignorar archivos temporales de PowerShell/scripts:
+*.ps1
